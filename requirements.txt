@@ -1,4 +1,4 @@
-aiofiles==24.1.0
+aiofiles==25.1.0
 aiosqlite==0.20.0
 async-pymongo==0.1.7
 dnspython==2.6.1
